@@ -5,9 +5,9 @@
 Role Name | Primary Responsibility | Secondary Responsibility
 ------ | ----------------------------- | ----------------------------------
 **Database Designer** | James | Harrison
-**Information Architect** | Chimwemwe | Dali
+**Information Architect** | Chimwemwe | Dalitso
 **Programmer** | Harrison | James
 **Web Designer** | George | Harrison
-**Tester** | Dali | Chimwemwe
+**Tester** | Dalitso | Chimwemwe
 **Scrum Master** | James | Harrison
 **Product Owner** | George | Nsendema
